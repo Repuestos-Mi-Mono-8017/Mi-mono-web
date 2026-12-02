@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repuestos Mi Mono 8017 | Repuestos de carros en Caracas</title>
+  <meta name="description" content="Repuestos Mi Mono 8017: rolineras, conectores, pistones, filtros de gasolina, estoperas, empacaduras, bendix, guayas y kits de gomas de válvulas. Al detal y al mayor en Caracas. Envíos nacionales.">
+  <meta name="theme-color" content="#0b2a4a">
+  <meta property="og:title" content="Repuestos Mi Mono 8017">
+  <meta property="og:description" content="Repuestos de carros al detal y al mayor en Caracas. Pide por WhatsApp: 0422-2367190.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2a4a'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='white' text-anchor='middle'%3EMM%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --azul: #0b2a4a;
+      --azul-2: #134074;
+      --azul-claro: #e8f0f9;
+      --blanco: #ffffff;
+      --texto: #10233a;
+      --gris: #5a6b7d;
+      --verde: #1fa855;
+      --verde-hover: #178a45;
+      --borde: #d6e1ee;
+      --radio: 14px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--texto);
+      background: var(--blanco);
+      line-height: 1.55;
+      font-size: 17px;
+    }
+    a { color: inherit; }
+    .contenedor { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+
+    /* Barra superior */
+    header.barra {
+      position: sticky; top: 0; z-index: 10;
+      background: var(--azul); color: var(--blanco);
+      box-shadow: 0 2px 10px rgba(0,0,0,.15);
+    }
+    .barra .contenedor { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 12px; }
+    .marca { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; letter-spacing: .3px; }
+    .marca .sello {
+      width: 38px; height: 38px; border-radius: 10px; background: var(--blanco); color: var(--azul);
+      display: grid; place-items: center; font-weight: 900; font-size: 15px;
+    }
+    .marca span { font-size: 17px; }
+    nav.menu { display: none; gap: 22px; }
+    nav.menu a { text-decoration: none; opacity: .9; font-size: 15px; }
+    nav.menu a:hover { opacity: 1; text-decoration: underline; }
+    .btn-mini {
+      background: var(--verde); color: var(--blanco); text-decoration: none; font-weight: 700;
+      padding: 8px 14px; border-radius: 999px; font-size: 15px; white-space: nowrap;
+    }
+
+    /* Portada */
+    .portada {
+      background: linear-gradient(160deg, var(--azul) 0%, var(--azul-2) 100%);
+      color: var(--blanco); padding: 48px 0 56px; text-align: center;
+    }
+    .portada .etiqueta {
+      display: inline-block; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25);
+      padding: 6px 12px; border-radius: 999px; font-size: 14px; margin-bottom: 16px;
+    }
+    .portada h1 { font-size: 34px; line-height: 1.15; margin: 0 0 12px; }
+    .portada p { font-size: 18px; margin: 0 auto 28px; max-width: 560px; opacity: .92; }
+    .btn-whatsapp {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      background: var(--verde); color: var(--blanco); text-decoration: none; font-weight: 800;
+      font-size: 19px; padding: 16px 26px; border-radius: 999px; width: 100%; max-width: 380px;
+      box-shadow: 0 6px 18px rgba(0,0,0,.25); transition: background .15s;
+    }
+    .btn-whatsapp:hover { background: var(--verde-hover); }
+    .btn-whatsapp svg { width: 26px; height: 26px; flex: none; }
+    .portada .datos { margin-top: 18px; font-size: 15px; opacity: .85; }
+
+    /* Secciones */
+    section { padding: 52px 0; }
+    section.claro { background: var(--azul-claro); }
+    h2 { font-size: 27px; margin: 0 0 8px; color: var(--azul); text-align: center; }
+    .sub { text-align: center; color: var(--gris); margin: 0 auto 30px; max-width: 560px; }
+
+    /* Productos */
+    .grilla { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .producto {
+      background: var(--blanco); border: 1px solid var(--borde); border-radius: var(--radio);
+      padding: 18px 14px; text-align: center; font-weight: 700; color: var(--azul);
+    }
+    .producto .icono {
+      width: 46px; height: 46px; margin: 0 auto 10px; border-radius: 12px;
+      background: var(--azul); color: var(--blanco); display: grid; place-items: center; font-size: 22px;
+    }
+    .nota { text-align: center; margin-top: 22px; color: var(--gris); }
+
+    /* Mayor */
+    .tarjetas { display: grid; gap: 14px; }
+    .tarjeta {
+      border: 1px solid var(--borde); border-radius: var(--radio); padding: 22px; background: var(--blanco);
+    }
+    .tarjeta h3 { margin: 0 0 6px; color: var(--azul); font-size: 20px; }
+    .tarjeta p { margin: 0; color: var(--gris); }
+    .tarjeta.destacada { background: var(--azul); border-color: var(--azul); }
+    .tarjeta.destacada h3, .tarjeta.destacada p { color: var(--blanco); }
+
+    /* Contacto */
+    .contacto { text-align: center; }
+    .lista-contacto { list-style: none; padding: 0; margin: 0 auto 28px; max-width: 420px; display: grid; gap: 10px; }
+    .lista-contacto li {
+      background: var(--blanco); border: 1px solid var(--borde); border-radius: var(--radio); padding: 14px;
+    }
+    .lista-contacto strong { display: block; color: var(--azul); font-size: 14px; text-transform: uppercase; letter-spacing: .5px; }
+    .lista-contacto a { text-decoration: none; font-weight: 700; word-break: break-word; }
+
+    footer { background: var(--azul); color: var(--blanco); text-align: center; padding: 26px 0 96px; font-size: 14px; }
+    footer p { margin: 4px 0; opacity: .85; }
+
+    /* Botón flotante de WhatsApp */
+    .flotante {
+      position: fixed; right: 16px; bottom: 16px; z-index: 20;
+      width: 60px; height: 60px; border-radius: 50%; background: var(--verde);
+      display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0,0,0,.3);
+    }
+    .flotante svg { width: 32px; height: 32px; }
+
+    @media (min-width: 720px) {
+      nav.menu { display: flex; }
+      .portada { padding: 80px 0 88px; }
+      .portada h1 { font-size: 48px; }
+      .grilla { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .tarjetas { grid-template-columns: repeat(3, 1fr); }
+      footer { padding-bottom: 26px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="barra">
+    <div class="contenedor">
+      <a class="marca" href="#inicio" aria-label="Repuestos Mi Mono 8017, ir al inicio">
+        <div class="sello">MM</div>
+        <span>Repuestos Mi Mono 8017</span>
+      </a>
+      <nav class="menu" aria-label="Menú principal">
+        <a href="#productos">Productos</a>
+        <a href="#mayor">Al mayor</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn-mini" href="https://wa.me/584222367190?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20repuestos" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="portada" id="inicio">
+      <div class="contenedor">
+        <div class="etiqueta">Empresa familiar desde 2019</div>
+        <h1>Repuestos para tu carro en Caracas</h1>
+        <p>Al detal y al mayor. Te ayudamos a conseguir la pieza que necesitas, rápido y sin complicaciones.</p>
+        <a class="btn-whatsapp" href="https://wa.me/584222367190?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20repuestos" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.24-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.44 9.43m8.03-17.46A11.27 11.27 0 0 0 12.05.72C5.8.72.7 5.8.7 12.06c0 2 .52 3.95 1.52 5.67L.6 23.62l6.04-1.58a11.33 11.33 0 0 0 5.4 1.38h.01c6.25 0 11.34-5.09 11.35-11.34 0-3.03-1.18-5.88-3.32-8.02"/></svg>
+          Pide por WhatsApp
+        </a>
+        <div class="datos">0422-2367190 · Las Flores de Puente Hierro, Caracas</div>
+      </div>
+    </section>
+
+    <section id="productos">
+      <div class="contenedor">
+        <h2>Nuestros productos</h2>
+        <p class="sub">Repuestos para el motor y el sistema de arranque. Escríbenos con la marca, el modelo y el año de tu carro.</p>
+        <div class="grilla">
+          <div class="producto"><div class="icono">⚙️</div>Rolineras</div>
+          <div class="producto"><div class="icono">🔌</div>Conectores</div>
+          <div class="producto"><div class="icono">🔩</div>Pistones</div>
+          <div class="producto"><div class="icono">⛽</div>Filtros de gasolina</div>
+          <div class="producto"><div class="icono">⭕</div>Estoperas</div>
+          <div class="producto"><div class="icono">🧩</div>Empacaduras</div>
+          <div class="producto"><div class="icono">🔑</div>Bendix</div>
+          <div class="producto"><div class="icono">➰</div>Guayas</div>
+          <div class="producto"><div class="icono">🛠️</div>Kits de gomas de válvulas</div>
+        </div>
+        <p class="nota">¿No ves lo que buscas? Pregúntanos: seguro te lo conseguimos.</p>
+      </div>
+    </section>
+
+    <section class="claro" id="mayor">
+      <div class="contenedor">
+        <h2>Ventas al mayor</h2>
+        <p class="sub">Atendemos tiendas de repuestos, talleres, rectificadoras y mecánicos.</p>
+        <div class="tarjetas">
+          <div class="tarjeta destacada">
+            <h3>🚚 Envío gratis en Caracas</h3>
+            <p>En todas las compras al mayor dentro de Caracas.</p>
+          </div>
+          <div class="tarjeta">
+            <h3>📦 Envíos nacionales</h3>
+            <p>Mandamos tu pedido a cualquier parte de Venezuela.</p>
+          </div>
+          <div class="tarjeta">
+            <h3>📋 Lista de precios</h3>
+            <p>Pide la lista actualizada por WhatsApp y recíbela al momento.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <div class="contenedor">
+        <h2>Contáctanos</h2>
+        <p class="sub">Respondemos rápido por WhatsApp.</p>
+        <ul class="lista-contacto">
+          <li><strong>WhatsApp</strong><a href="https://wa.me/584222367190" target="_blank" rel="noopener">0422-2367190</a></li>
+          <li><strong>Correo</strong><a href="mailto:aa8017np@gmail.com">aa8017np@gmail.com</a></li>
+          <li><strong>Ubicación</strong>Las Flores de Puente Hierro, Caracas</li>
+          <li><strong>Instagram</strong><a href="https://www.instagram.com/repuestos_mimono8017/" target="_blank" rel="noopener">@repuestos_mimono8017</a></li>
+        </ul>
+        <a class="btn-whatsapp" href="https://wa.me/584222367190?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20repuestos" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.24-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.44 9.43m8.03-17.46A11.27 11.27 0 0 0 12.05.72C5.8.72.7 5.8.7 12.06c0 2 .52 3.95 1.52 5.67L.6 23.62l6.04-1.58a11.33 11.33 0 0 0 5.4 1.38h.01c6.25 0 11.34-5.09 11.35-11.34 0-3.03-1.18-5.88-3.32-8.02"/></svg>
+          Escríbenos ahora
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <p><strong>Repuestos Mi Mono 8017</strong></p>
+      <p>Empresa familiar desde 2019 · Las Flores de Puente Hierro, Caracas</p>
+      <p>© <span id="anio">2026</span> Repuestos Mi Mono 8017</p>
+    </div>
+  </footer>
+
+  <a class="flotante" href="https://wa.me/584222367190?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20repuestos" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.24-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.44 9.43m8.03-17.46A11.27 11.27 0 0 0 12.05.72C5.8.72.7 5.8.7 12.06c0 2 .52 3.95 1.52 5.67L.6 23.62l6.04-1.58a11.33 11.33 0 0 0 5.4 1.38h.01c6.25 0 11.34-5.09 11.35-11.34 0-3.03-1.18-5.88-3.32-8.02"/></svg>
+  </a>
+
+  <script>document.getElementById('anio').textContent = new Date().getFullYear();</script>
+</body>
+</html>
